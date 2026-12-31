@@ -8,14 +8,27 @@
 [![Python](https://img.shields.io/badge/python-3.10%2B-blue.svg)](pyproject.toml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 [![Tests](https://img.shields.io/badge/tests-233%20passing-brightgreen.svg)](tests/)
+![pandas](https://img.shields.io/badge/pandas-150458?logo=pandas&logoColor=white)
+![statsmodels](https://img.shields.io/badge/statsmodels-4b8bbe)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-f7931e?logo=scikitlearn&logoColor=white)
 
 *Alan Vazquez, CFA — June 2026*
+
+[Investment process](#the-investment-process) · [Findings](#findings--deliverables) · [Architecture](#architecture) · [Production pipeline](#production-pipeline--one-command) · [Quick start](#quick-start) · [Docs map](#project-documentation-map) · [License](#license)
 
 </div>
 
 ---
 
 This repository implements, validates and operates factor-based country rotation strategies on 34 developed and emerging equity markets (daily data, 2010–2025). Its distinguishing commitment is **evidentiary honesty**: every strategy faces pre-registered certification gates (deflated Sharpe, Monte-Carlo nulls, walk-forward, bootstrap), every transform is leak-tested by automated perturbation checks, every artifact is byte-deterministic, and negative results are reported with the same prominence as positive ones.
+
+| At a glance | |
+|---|---|
+| **Universe** | 34 developed and emerging equity markets, daily data 2010–2025 |
+| **Signal** | 50/50 Momentum/Valuation composite, traded on its 63-day change |
+| **Construction** | Cap-Tilt: cap-weight base + 30% active-share budget, quarterly rebalance |
+| **Validation** | Pre-registered gates: deflated Sharpe, Monte-Carlo nulls, walk-forward, bootstrap |
+| **Operations** | One registry-driven command (`python scripts/pipeline.py quarterly`), byte-deterministic artifacts |
 
 **The full evidence cycle is documented in an academic-style paper:** [*Factor-Based Country Rotation Under Honest Validation*](docs/research/paper_country_rotation_2026.md).
 
@@ -238,3 +251,11 @@ python scripts/pipeline.py quarterly
 ## License
 
 [MIT](LICENSE) — © 2026 Alan Vazquez.
+
+---
+
+<div align="center">
+
+**Author:** Alan Vazquez, CFA ([@alanvaa06](https://github.com/alanvaa06))
+
+</div>
